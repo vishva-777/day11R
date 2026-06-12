@@ -1,0 +1,5 @@
+S3 = Simple Storage Service - cloud storage
+aws s3 ls = list buckets
+aws s3 cp = upload/download files
+aws s3 sync = sync entire folder
+S3 is private by default - secure!
